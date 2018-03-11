@@ -1,6 +1,7 @@
   * [Home](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Home)
   * [Getting Started](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Getting-Started)
   * [Developer-Guide](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Developer-Guide)
+    * [Maya Module](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Maya-Module)
     * [Plug-ins](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Plugins)
     * [Scripts](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Scripts)
       * [mimic.py](https://github.com/AutodeskRoboticsLab/Mimic/wiki/mimic.py)
