@@ -4,6 +4,7 @@
     * [Plug-ins](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Plugins)
     * [Scripts](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Scripts)
       * [mimic.py](https://github.com/AutodeskRoboticsLab/Mimic/wiki/mimic.py)
+      * [mimic_utils.py](https://github.com/AutodeskRoboticsLab/Mimic/wiki/mimic_utils.py)
     * [Rigs](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Rigs)
     * [Icons](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Icons)
     * [Shelves](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Shelves)
