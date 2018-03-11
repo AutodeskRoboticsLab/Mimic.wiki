@@ -4,6 +4,7 @@
     * [Maya Module](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Maya-Module)
     * [Plug-ins](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Plugins)
     * [Scripts](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Scripts)
+      * [config.py](https://github.com/AutodeskRoboticsLab/Mimic/wiki/config.py)
       * [mimic.py](https://github.com/AutodeskRoboticsLab/Mimic/wiki/mimic.py)
       * [mimic_utils.py](https://github.com/AutodeskRoboticsLab/Mimic/wiki/mimic_utils.py)
     * [Rigs](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Rigs)
