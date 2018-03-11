@@ -1,6 +1,5 @@
 [Home](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Home)  
 [Installation](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Installation)
-
 <details><summary>User Guide</summary>
 <p>
 
