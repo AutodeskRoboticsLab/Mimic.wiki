@@ -4,4 +4,4 @@
     * [Tutorial mode](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Usage%3A-Tutorial-mode)
     * [Init mode](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Usage%3A-Init-mode)
     * [Command line modifiers](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Usage%3A-Command-line-modifiers)
-  * [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
+  * [Roadmap](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Roadmap)
