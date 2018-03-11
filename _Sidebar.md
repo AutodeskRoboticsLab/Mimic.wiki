@@ -1,5 +1,6 @@
   * [Home](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Home)
   * [Installation](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Installation)
+  * [User Guide](https://github.com/AutodeskRoboticsLab/Mimic/wiki/User-Guide)
   * [Developer Guide](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Developer-Guide)
     * [Tutorial mode](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Developer-Guide%3A-Tutorial-mode)
     * [Command line modifiers](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Developer-Guide%3A-Command-line-modifiers)
