@@ -1,4 +1,4 @@
-  * [Home](https://github.com/AutodeskRoboticsLab/Mimic/wiki/About)
+  * [Home](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Home)
   * [Installation](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Installation)
   * [Usage](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Usage)
     * [Tutorial mode](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Usage%3A-Tutorial-mode)
