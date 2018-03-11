@@ -1,5 +1,5 @@
   * [Home](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Home)
-  * [Installation](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Installation)
+  * [Getting Started](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Getting-Started)
   * [Developer-Guide](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Developer-Guide)
     * [Plug-ins](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Plugins)
     * [Scripts](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Scripts)
