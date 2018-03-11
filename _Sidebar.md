@@ -2,6 +2,6 @@
   * [Installation](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Installation)
   * [Usage](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Usage)
     * [Tutorial mode](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Usage%3A-Tutorial-mode)
-    * [Init mode](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Usage%3A-Init-mode)
     * [Command line modifiers](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Usage%3A-Command-line-modifiers)
+    * [Init mode](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Usage%3A-Init-mode)
   * [Roadmap](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Roadmap)
