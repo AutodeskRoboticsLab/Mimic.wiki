@@ -1,19 +1,11 @@
-[Home](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Home)  
-[Getting Started](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Getting-Started)  
-
-<details><summary>User Guide</summary>  
-
-  * [Overview](https://github.com/AutodeskRoboticsLab/Mimic/wiki/User-Guide)
+* [Home](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Home)  
+* [Getting Started](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Getting-Started)  
+* [User Guide](https://github.com/AutodeskRoboticsLab/Mimic/wiki/User-Guide)
   * [Animate](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Animate)
   * [Program](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Program)
   * [Setup](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Setup)
   * [Prefs](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Prefs) 
-
-</details>  
-
-<details><summary>Developer Guide</summary>   
- 
-  * [Overview](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Developer-Guide)  
+* [Developer Guide](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Developer-Guide)  
   * [Maya Module](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Maya-Module)  
   * [Plug-ins](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Plugins)  
     * [robotAccumRot.py](https://github.com/AutodeskRoboticsLab/Mimic/wiki/robotAccumRot.py)  
@@ -41,8 +33,7 @@
   * [Rigs](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Rigs)  
   * [Icons](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Icons)  
   * [Shelves](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Shelves)  
-
-</details>  
+* [Roadmap](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Roadmap)  
 
 
 
