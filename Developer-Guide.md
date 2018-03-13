@@ -1,4 +1,4 @@
-#Mimic
+# MIMIC
 
 ### Developer notes
 
