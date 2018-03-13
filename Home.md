@@ -4,5 +4,7 @@ Mimic was developed as part of a research project in Autodesk's Robotics Lab.
 
 For comments, questions, rigging requests, etc., please email mimic@autodesk.com, or visit WEBSITE to join our Slack community
 
+[[images/mimic_01.png]]
+
 ---
 Visit the [Getting Started](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Getting-Started) page for installation instructions
