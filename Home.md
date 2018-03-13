@@ -7,4 +7,4 @@ For comments, questions, rigging requests, etc., please email mimic@autodesk.com
 [[images/mimic_01.png]]
 
 ---
-Visit the [Getting Started](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Getting-Started) page for installation instructions
+Visit [Getting Started](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Getting-Started) for installation instructions
