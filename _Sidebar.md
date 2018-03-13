@@ -14,6 +14,8 @@
       * [mimic_utils.py](https://github.com/AutodeskRoboticsLab/Mimic/wiki/mimic_utils.py)
       * [general_utils.py](https://github.com/AutodeskRoboticsLab/Mimic/wiki/general_utils.py)
       * [robotmath](https://github.com/AutodeskRoboticsLab/Mimic/wiki/robotmath)
+        * [inverse_kinematics.py](https://github.com/AutodeskRoboticsLab/Mimic/wiki/inverse_kinematics.py)
+        * [transforms.py](https://github.com/AutodeskRoboticsLab/Mimic/wiki/transforms.py)
       * [postproc](https://github.com/AutodeskRoboticsLab/Mimic/wiki/postproc)
       * [comms](https://github.com/AutodeskRoboticsLab/Mimic/wiki/comms)
     * [Rigs](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Rigs)
