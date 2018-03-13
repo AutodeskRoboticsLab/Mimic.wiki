@@ -12,6 +12,7 @@
       * [config.py](https://github.com/AutodeskRoboticsLab/Mimic/wiki/config.py)
       * [mimic.py](https://github.com/AutodeskRoboticsLab/Mimic/wiki/mimic.py)
       * [mimic_utils.py](https://github.com/AutodeskRoboticsLab/Mimic/wiki/mimic_utils.py)
+      * [general_utils.py](https://github.com/AutodeskRoboticsLab/Mimic/wiki/general_utils.py)
     * [Rigs](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Rigs)
     * [Icons](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Icons)
     * [Shelves](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Shelves)
