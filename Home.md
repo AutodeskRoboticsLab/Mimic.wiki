@@ -6,20 +6,19 @@ MIMIC is an open-source and intuitive plugin for [Autodesk Maya](https://www.aut
 that allows for the simulation, programming, and control of industrial robots.
 Written in Python 2.7. 
 
-*Until we reach Version 1.0, Mimic should be considered "in development" and,
-at any time, may be buggy, poorly documented, or dangerous. Beware!*
+*Until we reach Version 1.0, Mimic should be considered "in development". You are responsible for all safety procedures related to physical robots*
 
 ### Getting started
 
 Download the latest [release](https://git.autodesk.com/RobotOverlords/Mimic/releases)
 or clone this repository to get started. To install MIMIC, copy the contents of
-the directory *Mimic/* into one of the following directories, depending on your
+the *Mimic-0.2/* folder into one of the following directories, depending on your
 operating system:
 
     macOS   ~/Library/Preferences/Autodesk/maya/modules
     Windows ~/Documents/maya/modules
 
-If the /modules folder doesn't exist, create it.
+If the *modules* folder doesn't exist, create it.
 
 When you're done, open Maya, click on the Mimic shelf, and click on the
 Mimic icon; that's it!
@@ -27,9 +26,9 @@ Mimic icon; that's it!
 ### Join the community!
 
 Help us out and contribute to this repository!
-Submit an [issue](https://git.autodesk.com/RobotOverlords/Mimic/issues) or
-open a [pull request](https://git.autodesk.com/RobotOverlords/Mimic/pulls)
-for any bugs or improvements to this software. See [devnotes](mimic/docs/devnotes.md)
+Submit an [issue](https://github.com/AutodeskRoboticsLab/Mimic/issues) or
+open a [pull request](https://github.com/AutodeskRoboticsLab/Mimic/pulls)
+for any bugs or improvements to this software. See [Developer Guide](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Developer-Guide)
 for programming guidelines.
 
 Join the our [slack channel](https://slack.com/)! (details coming soon)
