@@ -33,5 +33,9 @@
     * [Rigs](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Rigs)  
     * [Icons](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Icons)  
     * [Shelves](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Shelves)  
-  * [Roadmap](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Roadmap)  
 
+<details><summary>Roadmap</summary>
+<p>  
+    [Roadmap](https://github.com/AutodeskRoboticsLab/Mimic/wiki/Roadmap) 
+</p>
+</details>
