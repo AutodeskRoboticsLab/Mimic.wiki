@@ -12,7 +12,7 @@ Written in Python 2.7.
 
 Download the latest [release](https://git.autodesk.com/RobotOverlords/Mimic/releases)
 or clone this repository to get started. To install MIMIC, copy the contents of
-the *Mimic-0.2/* folder into one of the following directories, depending on your
+the release folder into one of the following directories, depending on your
 operating system:
 
     macOS   ~/Library/Preferences/Autodesk/maya/modules
