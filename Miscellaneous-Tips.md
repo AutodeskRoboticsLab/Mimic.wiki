@@ -8,7 +8,7 @@ Maya Tips
 
 Singularities
 * If your robot's default home position is in a singularity it is best to set an FK keyframe with the exact joint poses, then use FK to move the robot out of singularity and set another FK keyframe (example: move J5 of a Kuka from 0 to 30 degrees). 
-* If you want to transition to inverse kinematic control set an IK keyframe immediately after the last FK frame (without moving the robot).
+   - If you want to transition to inverse kinematic control set an IK keyframe immediately after the last FK frame (without moving the robot).
 
 Kuka EntertainTech Tips
 * By default you should begin your animation in the robot's home position (usually 0/-90/90/0/0/0 for A1-6)
